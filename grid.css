@@ -1,0 +1,85 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    margin: 20px;
+}
+
+/* MAIN GRID LAYOUT */
+.grid-layout {
+    width: 80%;
+    min-height: 90vh;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 200px 1fr 1fr 1fr;
+
+    grid-template-rows: 80px 180px 180px 70px;
+
+    grid-template-areas:
+        "header header header header"
+        "sidebar main main main"
+        "sidebar box1 box2 box3"
+        "footer footer footer footer";
+
+    gap: 10px;
+}
+
+/* GRID ITEMS */
+
+header {
+    grid-area: header;
+    background-color: lightblue;
+}
+
+aside {
+    grid-area: sidebar;
+    background-color: lightpink;
+}
+
+main {
+    grid-area: main;
+    background-color: lightgreen;
+}
+
+.box1 {
+    grid-area: box1;
+    background-color: lightyellow;
+}
+
+.box2 {
+    grid-area: box2;
+    background-color: lightcoral;
+}
+
+.box3 {
+    grid-area: box3;
+    background-color: lightgray;
+}
+
+footer {
+    grid-area: footer;
+    background-color: lightblue;
+}
+
+/* COMMON STYLE */
+header, aside, main,
+.box1, .box2, .box3, footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    border: 2px solid black;
+}
+ 

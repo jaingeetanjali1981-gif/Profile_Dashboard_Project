@@ -1,0 +1,217 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f0ff;
+    color: #333;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #6555dc, #8b70e8);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 1rem;
+}
+
+/* Navigation */
+.layout-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.layout-nav a {
+    text-decoration: none;
+    color: #6555dc;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.layout-nav a:hover {
+    background: #eee9ff;
+    transform: translateY(-3px);
+}
+
+/* Main Container */
+.main-container {
+    width: 80%;
+    min-height: 80vh;
+    margin: 30px auto;
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+/* Profile Card */
+.profile-card {
+    width: 25rem;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.profile-image {
+    width: 30%;
+    border-radius: 50%;
+    border: 4px solid #8b70e8;
+    margin-bottom: 15px;
+}
+
+.profile-card h2 {
+    color: #6555dc;
+    margin-bottom: 10px;
+}
+
+.profile-card p {
+    font-size: 1rem;
+    margin-bottom: 12px;
+}
+
+.student-role {
+    color: #6555dc;
+    font-weight: bold;
+}
+
+.college-name {
+    color: #777;
+}
+
+/* Profile Button */
+.profile-button {
+    background: #6555dc;
+    color: white;
+    border: none;
+    padding: 0.8em 1.5em;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.profile-button:hover {
+    background: #4032a5;
+}
+
+/* Dashboard Content */
+.dashboard-content {
+    flex: 1;
+}
+
+/* Welcome Card */
+.welcome-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    margin-bottom: 20px;
+}
+
+.welcome-card h2 {
+    color: #6555dc;
+    margin-bottom: 12px;
+}
+
+.welcome-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Statistics */
+.stats-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    flex: 1;
+    background: white;
+    padding: 25px 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+.stat-card h2 {
+    color: #6555dc;
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    font-size: 1rem;
+}
+
+/* Recent Activity */
+.activity-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+.activity-card h2 {
+    color: #6555dc;
+    margin-bottom: 18px;
+}
+
+.activity-card p {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 1rem;
+}
+
+/* Footer */
+.footer {
+    background: #6555dc;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .main-container {
+        width: 90%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .profile-card {
+        width: 100%;
+    }
+
+    .dashboard-content {
+        width: 100%;
+    }
+
+    .stats-container {
+        flex-direction: column;
+    }
+}
+ 
